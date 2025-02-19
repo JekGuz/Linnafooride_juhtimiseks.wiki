@@ -1,1 +1,11 @@
-Welcome to the Linnafooride_juhtimiseks wiki!
+# **Linnafooride juhtimise süsteem**
+
+## **Projekti ülevaade**
+
+- [Koduleht 🏠](https://github.com/JekGuz/testCV/wiki/Home)
+- [Projekti eesmärk 🎯 ](https://github.com/JekGuz/testCV/wiki/Projekti_eesmärk)
+- [Probleemi kirjeldus ⚠️ ](https://github.com/JekGuz/testCV/wiki/Probleemi_kirjeldus)
+- [Lahenduse kirjeldus 💡](https://github.com/JekGuz/testCV/wiki/Lahenduse_kirjeldus)
+- [Arhitektuur 🏗️](https://github.com/JekGuz/testCV/wiki/Arhitektuur)
+
+
