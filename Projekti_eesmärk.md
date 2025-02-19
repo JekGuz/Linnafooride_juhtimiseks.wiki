@@ -5,7 +5,7 @@
 - [Lahenduse kirjeldus 💡](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Lahenduse_kirjeldus)
 - [Arhitektuur 🏗️](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Arhitektuur)
 
-# **Projekti eesmärk 🎯**
+# 🎯 **Projekti eesmärk**
 
 Linnafooride juhtimise süsteemi eesmärk on optimeerida linna liiklusvoogu, kasutades reaalajas liiklusandmeid ja intelligentseid algoritme. Süsteem vähendab ummikuid, parandab liiklusohutust ning optimeerib fooride signaalide kestust vastavalt tegelikule liiklusolukorrale. See võimaldab vähendada tarbetuid ooteaegu ja suurendada liikluse sujuvust.
 
