@@ -5,6 +5,7 @@
 - [Probleemi kirjeldus ⚠️](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Probleemi_kirjeldus)
 - [Lahenduse kirjeldus 💡](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Lahenduse_kirjeldus)
 - [Arhitektuur 🏗️](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Arhitektuur)
+- [Riskianalüüs ⚠️](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Riskianaluus)
 
 # 🏗️ **Arhitektuur**
 Süsteem on üles ehitatud **moodulstruktuurina**, mis koosneb mitmest eraldi komponendist:
