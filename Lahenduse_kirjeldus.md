@@ -5,6 +5,7 @@
 - [Probleemi kirjeldus ⚠️](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Probleemi_kirjeldus)
 - [Lahenduse kirjeldus 💡](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Lahenduse_kirjeldus)
 - [Arhitektuur 🏗️](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Arhitektuur)
+- [Riskianalüüs ⚠️](https://github.com/JekGuz/Linnafooride_juhtimiseks/wiki/Riskianaluus)
 
 # 💡 **Lahenduse kirjeldus**
 Meie lahendus pakub **tarkvarapõhist juhtimissüsteemi**, mis kasutab reaalajas liiklusandmeid ja tehisintellekti, et optimeerida fooride tööd.
